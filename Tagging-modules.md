@@ -1,5 +1,6 @@
 # Possible tags in recipes
 * backend
+* calculation
 * checkout
 * customer management
 * dev tools

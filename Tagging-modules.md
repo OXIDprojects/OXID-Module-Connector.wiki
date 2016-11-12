@@ -1,4 +1,5 @@
 # Possible tags in recipes
+* analytics
 * backend
 * calculation
 * checkout

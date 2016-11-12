@@ -12,5 +12,6 @@
 * payment
 * performance
 * product presentation
+* search
 * SEO
 * themes

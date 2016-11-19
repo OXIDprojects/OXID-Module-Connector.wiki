@@ -1,4 +1,8 @@
-# Possible tags in recipes
+# Modultagging
+
+Please use only the following tags in your module recipes:
+
+
 * admin tools
 * analytics
 * backend

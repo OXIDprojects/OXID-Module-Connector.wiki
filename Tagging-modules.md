@@ -1,4 +1,4 @@
-# Modultagging
+# Tagging modules
 
 Please use only the following tags in your module recipes:
 

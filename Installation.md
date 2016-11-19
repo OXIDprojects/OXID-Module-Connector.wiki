@@ -42,6 +42,7 @@ $ php ioly.php list
 $ php ioly.php search paypal
 $ php ioly.php show oxid/paypal
 $ php ioly.php install oxid/paypal 3.2.1
+````
 
 ---
 

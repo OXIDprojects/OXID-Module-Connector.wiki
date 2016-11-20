@@ -4,7 +4,7 @@ There are three ways to install the OXID module connector.
 
 ## Download
 
-1. [download OXID Modul Connector](https://github.com/OXIDprojects/OXID-Module-Connector/archive/recipes.zip)
+1. [download OXID Modul Connector](https://github.com/OXIDprojects/OXID-Module-Connector/archive/module.zip)
 2. Extract module (oxcom-omc) to the /modules directory
 3. Activate module
 4. That´s it!

@@ -1,8 +1,8 @@
-#Introduction 
+##Introduction 
 
-It´s realy easy to write your own recipe.
+It´s realy easy to write your own recipe for the OXID module connector.
 
-1. fork ioly master branch ([Contributing to the ioly Cookbook](https://github.com/ioly/ioly/wiki/Contributing-to-the-ioly-cookbook))
+1. [fork OMC recipes branch](https://github.com/OXIDprojects/OXID-Module-Connector/tree/recipes) 
 2. create vendor directory (if not exists)
 3. create recipe file
 4. send pull request
@@ -66,7 +66,7 @@ versions | 3.2.1 | arrray | Module versions (see table below)
 Key | Value | Type | Description
 --- | --- | --- | ---
 project | https://github.com/OXID-eSales/paypal/tree/v3.2.1 | string | Project / module url
-url | https://github.com/OXID-eSales/paypal/archive/v3.2.1.zip | string | Source file url
+url | https://github.com/OXID-eSales/paypal/archive/v3.2.1.zip | string | Source file url (if url is not set, module will be displayed, but installation is not possible)
 supported | 4.9, 4.8, 4.7 | array | Support application versions
 mapping | | array | Firectory / file mappgins  (see table below)
 
@@ -90,59 +90,6 @@ postinstall | | array | after module download
  | messsage | str | your notification message
  | link | str | information url
 
-##Commercial modules
-Starting with ioly core 1.9.0, you can also add commercial modules which require a license to download / install.
-All you have to do is use the value "Commercial" for the key "license" in your JSON file:
-
-``` json
-"license": "Commercial",
-```
-
-Then, the ioly core will look for an "auth/" folder in the same directory as ioly.php and scan for "VENDORNAME.json" (e.g. "shoptimax.json"). If such a file is found, the ioly core will read the auth information that is required for the package and try to use it for downloading the requested package. A sample auth JSON file looks like this:
-
-``` json
-{
-  "vendor": "shoptimax",
-  "modules": [
-    {
-      "name": "smxlogger",
-      "type": "oxid",
-      "auth": {
-        "type": "basic",
-        "username": "client1",
-        "password": "secret1"
-      },
-      "alt_url": ""
-    },
-    {
-      "name": "smxtools",
-      "type": "oxid",
-      "auth": {
-        "type": "token",
-        "tokenname": "private_token",
-        "tokenvalue": "secret2"
-      },
-      "alt_url": ""
-    },
-    {
-      "name": "shoptifind",
-      "type": "oxid",
-      "auth": {
-        "type": "header",
-        "headername": "X-SECRET",
-        "headervalue": "secret3"
-      },
-      "alt_url": "http://www.shoptifind.de/secret_folder_12345/protected_download.zip"
-    }
-  ]
-}
-```
-
-As you can see, you can use three different auth types, "basic", "token" or "header". "Basic" auth should be pretty clear, for "token" auth, the parameter and value will be appended to the package URL, e.g. http://www.myvendor.de/downloads/cool-package.zip?private_token=secret2 in the example above. 
-For "header" auth, the specified header values will be set for the download request.
-You can also specifiy an alternative ULR for the package in the auth JSON file, so you can change the original download URL from your package recipe (e.g. if you do not want to include the final download URL in the public ioly recipe).
-
-So, as a vendor, you can just send your customer a custom "vendor_name.json" file, containing auth information / login data for the modules the customer has bought, and the customer can copy this license file to the "auth/" subfolder in the ioly directory. The implementation how the download is handled / secured is totally up to you, you can simply use a .htcaccess file for basic auth or link to a PHP script which is evaluating the request or header parameters and then serves the ZIP file e.g.!
 
 ##More examples
 Using single mapping file ...

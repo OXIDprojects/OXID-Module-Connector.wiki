@@ -13,7 +13,9 @@ It´s realy easy to write your own recipe.
   {
       "name": "PayPal",
       "vendor": "oxid",
+      "id": "oepaypapl",
       "type": "oxid",
+      "picture": "",
       "license": "GNU",
       "desc": {
         "en": "PayPal payment method for checkout.",
@@ -51,8 +53,10 @@ Key | Value | Type | Description
 --- | --- | --- | ---
 name | PayPal | string | Module name
 vendor | oxid | string | Vendor name (= vendor directory name, lowercase, one word)
-type | oxid | string | Application type
+id | oepaypal | string | License type
+type | oxid | string | OXID module id (metadata.php)
 license | GNU | string | License type
+picture | http://my.shop/logo.jpg | string | Module icon [optional]
 desc | "en": "modul description" | array | Module description
 tags | frontend, paypal, payment, checkout | array | Module tags
 versions | 3.2.1 | arrray | Module versions (see table below)

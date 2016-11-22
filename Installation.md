@@ -37,7 +37,7 @@ $ cd /var/www/myshop.de/
 $ export IOLY_SYSTEM_BASE=/var/www/myshop.de/
 $ export IOLY_SYSTEM_VERSION=4.10
 $ php ioly.php update
-$ php ioly.php install oxcom/oxid-module-connector latest
+$ php ioly.php install oxcom/oxcom-omc latest
 $ php ioly.php list
 $ php ioly.php search paypal
 $ php ioly.php show oxid/paypal

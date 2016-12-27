@@ -36,6 +36,7 @@ Using OXID module connector via console. In this example, we'll search for an mo
 $ cd /var/www/myshop.de/
 $ export IOLY_SYSTEM_BASE=/var/www/myshop.de/
 $ export IOLY_SYSTEM_VERSION=4.10
+$ php ioly.php addcookbook omc https://github.com/OXIDprojects/OXID-Modul-Connector/archive/recipes.zip
 $ php ioly.php update
 $ php ioly.php install oxcom/oxcom-omc latest
 $ php ioly.php list

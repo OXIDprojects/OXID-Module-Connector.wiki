@@ -4,19 +4,17 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 
 ![OXID module connector](https://github.com/OXIDprojects/OXID-Module-Connector/blob/module/modules/oxcom/oxcom-omc/out/admin/img/omc_logo_200px.jpg)
 
-# Home
-
-# English version
-## About
+# [English version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki)
 ## For users
 * System requirements
-* Installation
-* Support
+* [Installation](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Installation)
+* [Support](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Support)
 * Trouble shooting
 
 ## For module developers
-* Writing a recipe
-	* Tagging conventions
+* [Get your module into OMC](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Contributing)
+	* [Writing a recipe](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Writing-a-recipe)
+	* [Tagging conventions](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Tagging-modules)
 * Module for OXID based shops
 * Quick submit for lazy bastards
 

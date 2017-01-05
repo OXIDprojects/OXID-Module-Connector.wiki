@@ -19,7 +19,7 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 * [Module for OXID based shops](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Module-for-OXID-based-extension-shops)
 * [Quick submit for lazy bastards](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Quick-submit-for-lazy-bastards-;\))
 
-## Help us editing this stuff
+## [Help us editing this stuff](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Help-us-editing-this-stuff)
 
 # Deutsche Version
 ## Über das Modul

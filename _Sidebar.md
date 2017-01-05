@@ -22,6 +22,18 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 ## [Help us editing this stuff](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Help-us-editing-this-stuff)
 
 # Deutsche Version
-## Über das Modul
 ## Für Benutzer
 * Systemvoraussetzungen
+* Installation
+* Usage
+* Support
+* Trouble shooting
+
+## For module developers
+* Dein Modul im OMC
+        * Ein Rezept schreiben
+                * Konventionen für's Tagging
+        * Modul für OXID basierte Shops
+        * Schnelleintrag für Faule
+
+## Beim Eintragen helfen

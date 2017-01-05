@@ -1,6 +1,6 @@
 There are three different ways to install the OXID module connector.
 
-## 1. Download
+## 1. via Download
 
 1. [download OXID Modul Connector](https://github.com/OXIDprojects/OXID-Module-Connector/archive/module.zip)
 2. Extract module (oxcom-omc) to the /modules directory of your OXID eShop installation
@@ -22,7 +22,7 @@ Add the following lines for you `composer.json`.
 }
 ````
 
-## via Terminal
+## 3. via Terminal
 
 Download OXID module connector core via console or via HTTP or:
 

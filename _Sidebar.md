@@ -30,10 +30,12 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 * Trouble shooting
 
 ## For module developers
-* Dein Modul im OMC
-        * Ein Rezept schreiben
-                * Konventionen für's Tagging
-        * Modul für OXID basierte Shops
-        * Schnelleintrag für Faule
+
+Dein Modul im OMC
+
+* Ein Rezept schreiben
+	* Konventionen für's Tagging
+* Modul für OXID basierte Shops
+* Schnelleintrag für Faule
 
 ## Beim Eintragen helfen

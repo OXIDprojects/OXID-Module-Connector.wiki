@@ -1,1 +1,1 @@
-(c) OXID Modul Connector | 2016
+(c) OXID Modul Connector | 2017

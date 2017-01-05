@@ -21,6 +21,8 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 
 ## [Help us editing this stuff](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Help-us-editing-this-stuff)
 
+***
+
 # Deutsche Version
 ## Für Benutzer
 * Systemvoraussetzungen

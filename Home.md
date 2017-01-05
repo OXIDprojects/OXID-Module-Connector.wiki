@@ -6,3 +6,7 @@ Please note that this is a community project that comes with absolutely no warra
 
 > ATTENTION! <br>
 > This module is designed for development and testing environments.<br>Please do not install any module in your live shop environment!<br>Please backup your installation (database + files) before installing a module via OXID Module Connector![ioly](https://github.com/ioly/)[ioly](https://github.com/ioly/)[ioly](https://github.com/ioly/)[ioly](https://github.com/ioly/)[ioly](https://github.com/ioly/)
+
+***
+
+OXID Module Connector (OMC) is licensed under MIT License. Please see the [LICENSE.md file](https://github.com/OXIDprojects/OXID-Module-Connector/blob/module/LICENSE.md) for details.

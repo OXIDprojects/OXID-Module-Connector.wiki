@@ -9,7 +9,7 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 * System requirements
 * [Installation](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Installation)
 * [Support](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Support)
-* Trouble shooting
+* [Trouble shooting](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Trouble-shooting)
 
 ## For module developers
 * [Get your module into OMC](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Contributing)

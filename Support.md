@@ -1,5 +1,3 @@
-# Support
-
 ## OXID forum
 
 As mentioned above, this is a community project, maintained by volunteers only. If you need help with OXID Module Connector, please turn to the [boards](http://forum.oxid-esales.com/), and avoid bugging the OMC or the OXIDforge editorial team.

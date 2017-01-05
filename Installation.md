@@ -48,6 +48,7 @@ $ php ioly.php install oxid/paypal 3.2.1
 ## Uninstall
 
 You're not satisfied with this module? Bummer! Of course you can uninstall this module as easy as any other:
+
 1. De-activate the module in the list of your installed modules
-2. Delete the folder modules/oxcom/omc from the modules directory on your server
-3. Go to the modules of your installed modules again, done
+1. Delete the folder modules/oxcom/omc from the modules directory on your server
+1. Go to the modules of your installed modules again, done

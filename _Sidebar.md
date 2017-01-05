@@ -9,20 +9,20 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 # English version
 ## About
 ## For users
-System requirements
-Installation
-Support
-Trouble shooting
+* System requirements
+* Installation
+* Support
+* Trouble shooting
 
 ## For module developers
-Writing a recipe
+* Writing a recipe
 	* Tagging conventions
-Module for OXID based shops
-Quick submit for lazy bastards
+* Module for OXID based shops
+* Quick submit for lazy bastards
 
 ## Help us editing this stuff
 
 # Deutsche Version
 ## Über das Modul
 ## Für Benutzer
-Systemvoraussetzungen
+* Systemvoraussetzungen

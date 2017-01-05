@@ -1,5 +1,3 @@
-# Installation
-
 There are three ways to install the OXID module connector.
 
 ## Download

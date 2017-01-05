@@ -1,13 +1,13 @@
-There are three ways to install the OXID module connector.
+There are three different ways to install the OXID module connector.
 
-## Download
+## 1. Download
 
 1. [download OXID Modul Connector](https://github.com/OXIDprojects/OXID-Module-Connector/archive/module.zip)
-2. Extract module (oxcom-omc) to the /modules directory
-3. Activate module
+2. Extract module (oxcom-omc) to the /modules directory of your OXID eShop installation
+3. Activate the module in admin panel
 4. That´s it!
 
-## Composer
+## 2. via Composer
 
 Add the following lines for you `composer.json`.
 
@@ -22,7 +22,7 @@ Add the following lines for you `composer.json`.
 }
 ````
 
-## Console
+## via Terminal
 
 Download OXID module connector core via console or via HTTP or:
 

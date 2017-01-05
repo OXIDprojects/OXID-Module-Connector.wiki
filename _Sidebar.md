@@ -13,8 +13,8 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 * [Trouble shooting](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Trouble-shooting)
 
 ## For module developers
-* [Get your module into OMC](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Contributing)
-	* [Writing a recipe](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Writing-a-recipe)
+[Get your module into OMC](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Contributing)
+* [Writing a recipe](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Writing-a-recipe)
 	* [Tagging conventions](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Tagging-modules)
 * Module for OXID based shops
 * Quick submit for lazy bastards

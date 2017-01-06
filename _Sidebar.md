@@ -19,7 +19,7 @@
 
 # [Deutsche Version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/%C3%9Cber-das-Projekt)
 ## Für Benutzer
-* Systemvoraussetzungen
+* [Systemvoraussetzungen](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Systemvoraussetzungen)
 * Installation
 * Usage
 * Support

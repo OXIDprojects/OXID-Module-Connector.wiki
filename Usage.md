@@ -1,10 +1,10 @@
-After successful installation, in OXID eShop admin panel -> Extensions -> Modules you'll find a new entry called "OXID module connector".
+After successful installation, in OXID eShop admin panel -> Extensions -> Modules you'll find a new entry "OXID module connector".
 
-Activate this module and set the configuration options that fit most for your needs.
+Activate this module and set the configuration options that fit your needs most.
 
-On the left side bar, you'll find a new entry "Connector".
+On the left side bar, you'll now find a new entry "Connector".
 
-When hitting this menu button the first time, all necessary data (ioly core, present module catalogue etc.) will be downloaded.
+When hitting this menu button the first time, all necessary data (ioly core, present module catalog etc.) will be downloaded.
 
 As soon as the module list will be displayed, you will be able to search for available modules and even to filter these modules by tag, price and installed modules.
 
@@ -12,7 +12,9 @@ If a module is not available for download by vendor, there will be a link to the
 
 ![](https://raw.githubusercontent.com/wiki/OXIDprojects/OXID-Module-Connector/Selection_037.png)
 
-Using OXID module connector via console. In this example, we'll search for an module and install this:
+## Using OXID module connector via console
+
+In this example, we'll search for the module "paypal" and install it:
 
 ``` sh
 $ cd /var/www/myshop.de/

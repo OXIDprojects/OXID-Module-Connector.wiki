@@ -16,8 +16,8 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 [Get your module into OMC](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Contributing)
 * [Writing a recipe](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Writing-a-recipe)
 	* [Tagging conventions](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Tagging-modules)
-* [Module for OXID based shops](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Module-for-OXID-based-extension-shops)
-* [Quick submit for lazy bastards](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Quick-submit-for-lazy-bastards-;\))
+* [Export for commercial modules](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Module-for-OXID-based-extension-shops)
+* [Propose modules](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Quick-submit-for-lazy-bastards-;\))
 
 ## [Help us editing this stuff](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Help-us-editing-this-stuff)
 
@@ -37,7 +37,7 @@ Dein Modul im OMC
 
 * Ein Rezept schreiben
 	* Konventionen für's Tagging
-* Modul für OXID basierte Shops
-* Schnelleintrag für Faule
+* Export für Kaufmodule
+* Module vorschlagen
 
 ## Beim Eintragen helfen

@@ -83,11 +83,11 @@ Key | Value | Type | Description
 --- | --- | --- | ---
 preinstall | | array | before / during module download
  | type | str | alert OR overlay
- | messsage | str | your notification message
+ | message | str | your notification message
  | link | str | information url
 postinstall | | array | after module download
  | type | str | alert OR overlay
- | messsage | str | your notification message
+ | message | str | your notification message
  | link | str | information url
 
 

@@ -1,0 +1,3 @@
+Wir werden für dieses Projekt niemals um Spenden bitten. Stattdessen nehmen wir viel lieber freiwillige Hilfe beim Editieren der Modul-Datenbank in Anspruch. Wenn Du ein bisschen Deiner Freizeit investieren kannst und diesem Projekt beim Wachsen helfen willst, wende Dich bitte an editorial-team@oxidforge.org, um Zugriff zur Datenbank und eine kleine Einweisung zu erhalten, wie das System funktioniert.
+
+Herzlichen Dank im Namen der gesamten Community!

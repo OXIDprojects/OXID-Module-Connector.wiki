@@ -34,4 +34,4 @@
 * [Export für Kaufmodule](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Export-f%C3%BCr-Kaufmodule)
 * [Module vorschlagen](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Module-vorschlagen)
 
-## Beim Eintragen helfen
+## [Beim Eintragen helfen](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Beim-Eintragen-helfen)

@@ -17,7 +17,7 @@
 
 ***
 
-# Deutsche Version
+# [Deutsche Version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/%C3%9Cber-das-Projekt)
 ## Für Benutzer
 * Systemvoraussetzungen
 * Installation

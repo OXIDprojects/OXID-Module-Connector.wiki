@@ -1,8 +1,9 @@
 Latest version: ![](https://oxidforge.org/omc/version.png)
 
 ***
+![OXID module connector](https://github.com/OXIDprojects/OXID-Module-Connector/blob/module/modules/oxcom/oxcom-omc/out/admin/img/omc_logo_200px.jpg) 
 
-![OXID module connector](https://github.com/OXIDprojects/OXID-Module-Connector/blob/module/modules/oxcom/oxcom-omc/out/admin/img/omc_logo_200px.jpg) OXID module connector (OMC) displays available modules and a short description, and it allows to install these modules automatically (if possible) and directly from the OXID eShop admin panel. If an automated installation is not possible for some reason, OMC links to the original module page.
+OXID module connector (OMC) displays available modules and a short description, and it allows to install these modules automatically (if possible) and directly from the OXID eShop admin panel. If an automated installation is not possible for some reason, OMC links to the original module page.
 
 This module is based on [ioly](https://github.com/ioly/) and was developed during the [#oxhackathon16](https://openspacer.org/12-oxid-community/136-oxid-hackathon-nuernberg-2016/) event. The OXIDforge editorial team currently takes care of the content (modules) in their leisure time, any [help](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Help-us-editing-this-stuff) is appreciated!
 

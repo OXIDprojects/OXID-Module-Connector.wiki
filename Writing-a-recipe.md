@@ -1,11 +1,11 @@
 ##Introduction 
 
-It´s realy easy to write your own recipe for the OXID module connector.
+It´s quite easy to write your own recipe for the OXID module connector.
 
 1. [fork OMC recipes branch](https://github.com/OXIDprojects/OXID-Module-Connector/tree/recipes) 
-2. create vendor directory (if not exists)
-3. create recipe file
-4. send pull request
+2. create a vendor directory (if it doesn't exist yet)
+3. create a recipe file
+4. send a pull request
 
 
 ##Example

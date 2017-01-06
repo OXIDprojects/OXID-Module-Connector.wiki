@@ -17,7 +17,7 @@ Latest version: ![](https://oxidforge.org/omc/version.png)
 * [Writing a recipe](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Writing-a-recipe)
 	* [Tagging conventions](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Tagging-modules)
 * [Export for commercial modules](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Export-for-commercial-modules)
-* [Propose modules](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Quick-submit-for-lazy-bastards-;\))
+* [Propose modules](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Propose-modules)
 
 ## [Help us editing this stuff](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Help-us-editing-this-stuff)
 

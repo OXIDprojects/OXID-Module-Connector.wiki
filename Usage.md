@@ -9,3 +9,5 @@ When hitting this menu button the first time, all necessary data (ioly core, pre
 As soon as the module list will be displayed, you will be able to search for available modules and even to filter these modules by tag, price and installed modules.
 
 If a module is not available for download by vendor, there will be a link to the module page.
+
+![](https://raw.githubusercontent.com/wiki/OXIDprojects/OXID-Module-Connector/Selection_037.png)

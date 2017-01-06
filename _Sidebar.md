@@ -25,7 +25,7 @@
 * [Hilfe und Unterstützung](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Hilfe-und-Unterst%C3%BCtzung)
 * [Bekannte Probleme](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Bekannte-Probleme)
 
-## For module developers
+## Für Modulentwickler
 
 Dein Modul im OMC
 

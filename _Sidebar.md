@@ -22,7 +22,7 @@
 * [Systemvoraussetzungen](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Systemvoraussetzungen)
 * [Installation](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Installation-(DE))
 * [Benutzung](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Benutzung)
-* Support
+* [Hilfe und Unterstützung](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Hilfe-und-Unterst%C3%BCtzung)
 * Trouble shooting
 
 ## For module developers

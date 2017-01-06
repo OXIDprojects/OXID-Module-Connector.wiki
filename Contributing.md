@@ -1,5 +1,3 @@
-# Contributing
-
 ## How to get your module into OXID Module Connector
 
 Good news first: your module is and will be completely independent from OXID Module Connector (OMC). All OMC will need is a json file that defines where to find the most important information as well as how to map your module structure into the folder structure of an OXID eShop installation.

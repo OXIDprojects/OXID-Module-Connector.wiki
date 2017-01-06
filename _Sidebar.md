@@ -32,6 +32,6 @@
 * [Ein Rezept schreiben](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Ein-Rezept-f%C3%BCr-OMC-schreiben)
 	* [Konventionen für's Tagging](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Tagging-Konventionen)
 * [Export für Kaufmodule](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Export-f%C3%BCr-Kaufmodule)
-* Module vorschlagen
+* [Module vorschlagen](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Module-vorschlagen)
 
 ## Beim Eintragen helfen

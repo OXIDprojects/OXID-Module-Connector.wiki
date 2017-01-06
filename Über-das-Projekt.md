@@ -5,7 +5,7 @@ Aktuelle Version: ![](https://oxidforge.org/omc/version.png)
 
 Der OXID Modul Connector (OMC) stellt verfügbare Module und eine Kurzbeschreibung dar und erlaubt es, diese Module (falls möglich) automatisch und direkt aus dem OXID eShop Adminbereich heraus zu installieren. Falls die automatische Installation aus irgendeinem Grund nicht möglich ist, verlinkt OMC direkt auf die originale Modulseite.
 
-Das Modul basiert auf [ioly](https://github.com/ioly/) und wurde während der [#oxhackathon16](https://openspacer.org/12-oxid-community/136-oxid-hackathon-nuernberg-2016/) Veranstaltung entwickelt. Das OXIDforge Editorial Team kümmert sich größtenteils in der Freizeit um die Inhalte (Module), jede Hilfe ist willkommen!
+Das Modul basiert auf [ioly](https://github.com/ioly/) und wurde während der [#oxhackathon16](https://openspacer.org/12-oxid-community/136-oxid-hackathon-nuernberg-2016/) Veranstaltung entwickelt. Das OXIDforge Editorial Team kümmert sich größtenteils in der Freizeit um die Inhalte (Module), jede [Hilfe](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Beim-Eintragen-helfen) ist willkommen!
 
 Bitte beachtet, dass es sich um ein Community-Projekt handelt, für das es keinerlei Garantie auf Komplettheit oder Richtigkeit der Inhalte gibt. Wenn Ihr das Projekt gut findet, freuen wir uns über das Einreichen weiterer Module oder auch gern über Euren Beitrag zur Weiterentwicklung.
 

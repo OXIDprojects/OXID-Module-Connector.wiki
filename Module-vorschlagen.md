@@ -1,0 +1,5 @@
+Diese Variante, Module an OMC zu übertragen ist für diejenigen gedacht, die Module und Erweiterungen finden, die noch nicht im OMC gelistet sind. Diese Person muss nicht notwendigerweise wissen, wie man eine JSON-Datei schreibt oder einen Pull-Request per GitHub sendet.
+
+Auf [dieser OXIDforge-Seite](https://oxidforge.org/de/oxid-modul-connector) gibt es ein Formular mit nur ein paar Pflichtfeldern. Die Daten für ein dort neu eingereichtes Modul werden von einem Team Freiwilliger geprüft und angereichert. Daraus wird eine JSON-Datei generiert, die als Rezept in diesem Repository abgelegt wird.
+
+Um unnötige Arbeit für die freiwilligen Helfer zu vermeiden, sieh bitte von einer solchen Einreichung ab, wenn Du weißt, wie JSON-Dateien generiert werden und schicke uns stattdessen lieber einen Pull Request.

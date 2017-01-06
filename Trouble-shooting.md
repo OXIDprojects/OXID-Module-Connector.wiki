@@ -1,3 +1,5 @@
+This page is tend to be used for collecting known issues
+
 ## sys_get_temp_dir() configuration problem
 
 If you receive the following error messages, the temp dir and/or openbase dir is most likely not configured on your server:

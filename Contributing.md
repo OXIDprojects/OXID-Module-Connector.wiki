@@ -4,4 +4,4 @@ Good news first: your module is and will be completely independent from OXID Mod
 
 [OMC: Writing a recipe](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Writing-a-recipe)
 
-As OXID Module Connector has been forked from the [ioly project](https://github.com/ioly/ioly/), you may find any useful informaiton (how to write a recipe/json, all about cook books etc.) in [ioly's wiki](https://github.com/ioly/ioly/wiki). If you want to see your module listed in OXID Module Connector, please simply send us a pull request with your recipe to the recipe branch of this repository. Please note that there's no general right of acceptance.
+As OXID Module Connector has been forked from the [ioly project](https://github.com/ioly/ioly/), you may find any useful information (how to write a recipe/json, all about cook books etc.) in [ioly's wiki](https://github.com/ioly/ioly/wiki). If you want to see your module listed in OXID Module Connector, please simply send us a pull request with your recipe to the recipe branch of this repository. Please note that there's no general right of acceptance.

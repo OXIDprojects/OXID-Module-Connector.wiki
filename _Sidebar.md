@@ -1,9 +1,3 @@
-Latest version: ![](https://oxidforge.org/omc/version.png)
-
-***
-
-![OXID module connector](https://github.com/OXIDprojects/OXID-Module-Connector/blob/module/modules/oxcom/oxcom-omc/out/admin/img/omc_logo_200px.jpg)
-
 # [English version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki)
 ## For users
 * [System requirements](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/System-requirements)

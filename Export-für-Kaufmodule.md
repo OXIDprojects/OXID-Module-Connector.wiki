@@ -1,0 +1,3 @@
+Wenn Du selbst einen OXID-basierten Shop betreibst, um OXID-Erweiterungen oder -Module zu vertreiben, findest Du dieses Tool möglicherweise sehr hilfreich: [OXID Module Connector Generator](https://github.com/Alpha-Sys/OXID-Module-Connector-Generator) ist eine Erweiterung, die die nötigen JSON-Dateien für OMC exportiert, die lediglich um ein paar Informationen angereichert werden müssen. Du kannst diese Dateien direkt als Pull Request in den [OMC recipe branch](https://github.com/OXIDprojects/OXID-Module-Connector/tree/recipes) einsenden.
+
+Herzlichen Dank an @AlphaSys für dieses Modul!

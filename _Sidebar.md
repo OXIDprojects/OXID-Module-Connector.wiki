@@ -27,7 +27,7 @@
 
 ## Für Modulentwickler
 
-Dein Modul im OMC
+[Dein Modul im OMC](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Dein-Modul-im-OMC)
 
 * Ein Rezept schreiben
 	* Konventionen für's Tagging

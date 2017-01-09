@@ -1,19 +1,3 @@
-Nach erfolgreicher Installation siehst Du im OXID eShop Administrationsbereich -> Extensions -> Module einen neuen Eintrag "OXID Modul Connector".
-
-Aktiviere dieses Modul und passe die Konfigurationseinstellungen nach Deinen Bedürfnissen an.
-
-In der linken Navigationsleiste gibt es jetzt einen Eintrag "Connector". 
-
-Wenn Du das erste Mal diesen Button benutzt, werden alle notwendigen Daten (Systemkern, aktueller Modul-Katalog usw.) herunter aktualisiert.
-
-Sobald die Liste der verfügbaren Module angezeigt wird, kannst Du die Suche benutzen und nach Tags, Preis und installierten Modulen filtern.
-
-Wenn ein Modul vom Hersteller nicht für den Download verfügbar gemacht wurde, erscheint ein Link zur Modulseite.
-
-![](https://github.com/OXIDprojects/OXID-Module-Connector/blob/module/screenshot_omc.png)
-
-## Den OXID Modul Connector über die Konsole benutzen
-
 In diesem Beispiel zeigen wir, wie man nach dem Modul "PayPal" sucht und es installiert:
 
 ``` sh

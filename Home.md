@@ -1,8 +1,6 @@
 Latest version: ![](https://oxidforge.org/omc/version.png)
 
-## [German version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/%C3%9Cber-das-Projekt)
-
-OXID Module Connector (OMC) displays available modules and a short description, and it allows to install these modules automatically (if possible) and directly from the OXID eShop admin panel. If an automated installation is not possible for some reason, OMC links to the original module page.
+OXID Module Connector (OMC) displays available modules and a short description, and it allows to install these modules automatically (if possible) and directly from the OXID eShop admin panel. If an automated installation is not possible for some reason, OMC links to the original module page. ([deutsche Version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/%C3%9Cber-das-Projekt))
 
 ![OXID Module Connector](https://raw.githubusercontent.com/wiki/OXIDprojects/OXID-Module-Connector/Selection_037.png)
 

@@ -1,8 +1,6 @@
 Aktuelle Version: ![](https://oxidforge.org/omc/version.png)
 
-## [Englische Version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki)
-
-Der OXID Modul Connector (OMC) stellt verfügbare Module und eine Kurzbeschreibung dar und erlaubt es, diese Module (falls möglich) automatisch und direkt aus dem OXID eShop Adminbereich heraus zu installieren. Falls die automatische Installation aus irgendeinem Grund nicht möglich ist, verlinkt OMC direkt auf die originale Modulseite.
+Der OXID Modul Connector (OMC) stellt verfügbare Module und eine Kurzbeschreibung dar und erlaubt es, diese Module (falls möglich) automatisch und direkt aus dem OXID eShop Adminbereich heraus zu installieren. Falls die automatische Installation aus irgendeinem Grund nicht möglich ist, verlinkt OMC direkt auf die originale Modulseite. ([English version](https://github.com/OXIDprojects/OXID-Module-Connector/wiki))
 
 ![](https://github.com/OXIDprojects/OXID-Module-Connector/blob/module/screenshot_omc.png)
 

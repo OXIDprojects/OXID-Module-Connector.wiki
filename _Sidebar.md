@@ -2,9 +2,9 @@
 ## For users
 * [System requirements](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/System-requirements)
 * [Installation](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Installation)
-* [Usage in terminal](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Usage-in-terminal)
 * [Support](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Support)
 * [Trouble shooting](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Trouble-shooting)
+* [Usage in terminal](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Usage-in-terminal)
 
 ## For module developers
 [Get your module into OMC](https://github.com/OXIDprojects/OXID-Module-Connector/wiki/Contributing)

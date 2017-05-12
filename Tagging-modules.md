@@ -6,6 +6,7 @@ Please use only the following tags in your module recipes:
 * backend
 * calculation
 * checkout
+* content
 * customer management
 * dev tools
 * frontend

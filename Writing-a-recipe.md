@@ -1,4 +1,4 @@
-##Introduction 
+## Introduction 
 
 It´s quite easy to write your own recipe for the OXID module connector.
 
@@ -8,7 +8,7 @@ It´s quite easy to write your own recipe for the OXID module connector.
 4. send a pull request
 
 
-##Example
+## Example
 ``` json
   {
       "name": "PayPal",
@@ -48,7 +48,7 @@ It´s quite easy to write your own recipe for the OXID module connector.
 ```
 
 
-##Documentation
+## Documentation
 Key | Value | Type | Description
 --- | --- | --- | ---
 name | PayPal | string | Module name

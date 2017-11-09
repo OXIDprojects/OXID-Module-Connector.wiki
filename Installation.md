@@ -7,7 +7,7 @@ OXID module connector can be installed three different ways:
 3. Activate the module in the admin panel
 4. That´s it!
 
-## 2. via Composer
+## 2. via Composer for OXID 4/5
 
 Add the following lines to your `composer.json`-file.
 
@@ -22,7 +22,15 @@ Add the following lines to your `composer.json`-file.
 }
 ````
 
-## 3. via Terminal
+## 2. via Composer for OXID 6
+
+Add the following lines to your `composer.json`-file.
+
+``` bash
+composer require oxid-community/modul-connector:dev-module-oxid6
+````
+
+## 4. via Terminal
 
 Download the OXID module connector core via terminal, HTTP or cURL:
 
